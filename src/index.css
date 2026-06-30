@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-bg-dark: #07010D;
+  --color-bg-darker: #0F0717;
+  --color-accent-purple: #B026FF;
+  --color-accent-pink: #FF49DB;
+  --color-accent-blue: #4ACBFF;
+  --color-text-white: #FFFFFF;
+  --color-text-gray: #CFCFCF;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-text-gray font-sans selection:bg-accent-purple selection:text-white antialiased;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-text-white font-semibold tracking-tight;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@utility glass {
+  @apply bg-[#1A1625] border border-white/5 shadow-lg;
+}
+
+@utility glass-card {
+  @apply bg-[#1A1625] border border-white/5 shadow-lg rounded-2xl transition-all duration-300 hover:shadow-[0_0_20px_rgba(176,38,255,0.15)] hover:border-accent-purple/30 hover:bg-[#1E192D];
+}
+
+@utility text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-accent-purple via-accent-pink to-accent-blue;
+}

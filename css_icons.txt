@@ -1,0 +1,10 @@
+export declare const SiUnocss: IconType;
+export declare const SiTailwindcss: IconType;
+export declare const SiPurgecss: IconType;
+export declare const SiPostcss: IconType;
+export declare const SiNormalizedotcss: IconType;
+export declare const SiEricsson: IconType;
+export declare const SiCsswizardry: IconType;
+export declare const SiCssmodules: IconType;
+export declare const SiCssdesignawards: IconType;
+export declare const SiCss: IconType;
